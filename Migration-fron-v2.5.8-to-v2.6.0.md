@@ -123,4 +123,4 @@ or
     - meta.BlockTimeBeforeByZone => check block time before by zone and return true/false
     - meta.BlockTimeAfterByZone => check block time after by zone and return true/false 
 
-For more information please check [here](www.blahblah.com)
+For more information please check [here](https://sixnetwork.gitbook.io/nft-gen-2-tech-doc/vKXrggFftKDGPdc967vp/)
